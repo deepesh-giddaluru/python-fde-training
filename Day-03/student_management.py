@@ -2,7 +2,7 @@ students = []
 
 student1 = {
     "name": "Deepesh",
-    "roll_number": 101,
+    "roll_number": 10,
     "marks": [85, 90, 95]
 }
 
