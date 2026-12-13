@@ -3,7 +3,7 @@
 student = {
     "name": "Deepesh",
     "age": 19,
-    "college": "KPRIT",
+    "college": "Kommri Paratap Reddy Institute Of Technology",
     "course": "CSE"
 }
 
